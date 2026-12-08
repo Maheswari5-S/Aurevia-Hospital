@@ -14,7 +14,7 @@ function Home() {
 
   useEffect(() => {
 
-    fetch("http://127.0.0.1:8000/api/stats/", {
+    fetch("https://aurevia-hospital-nvsl.onrender.com/api/stats/", {
       headers: {
         Authorization: `Token ${localStorage.getItem("token")}`,
       },
@@ -50,7 +50,7 @@ function Home() {
         </div>
 
         <img
-          src="/images/hospital.jpg"
+          src={`${import.meta.env.BASE_URL}images/hospital.jpg`}
           alt="Aurevia Hospital"
           className="hospital-image"
         />
@@ -97,7 +97,7 @@ function Home() {
         </Link>
       </section>
 
-      
+
 
     </div>
   );

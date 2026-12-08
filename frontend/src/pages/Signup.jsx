@@ -15,7 +15,7 @@ function Signup() {
 
         try {
             const response = await fetch(
-                "http://127.0.0.1:8000/api/signup/",
+                "https://aurevia-hospital-nvsl.onrender.com/api/signup/",
                 {
                     method: "POST",
                     headers: {

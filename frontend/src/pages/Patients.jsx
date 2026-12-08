@@ -8,7 +8,7 @@ function Patients() {
 
   useEffect(() => {
 
-    fetch("http://127.0.0.1:8000/api/patients/", {
+    fetch("https://aurevia-hospital-nvsl.onrender.com/api/patients/", {
       headers: {
         Authorization: `Token ${localStorage.getItem("token")}`,
       },
@@ -41,7 +41,7 @@ function Patients() {
           <div className="patient-card" key={patient.id}>
 
             <img
-              src={patient.image}
+             src={`${import.meta.env.BASE_URL}images/patient${patient.id}.jpg`}
               alt={patient.name}
             />
 
